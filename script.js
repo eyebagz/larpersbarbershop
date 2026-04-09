@@ -1,0 +1,1 @@
+console.log("Larpers Barber site loaded");
